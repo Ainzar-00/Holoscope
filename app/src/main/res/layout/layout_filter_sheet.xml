@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bottom_sheet_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:background="#DDDDDD" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sort &amp; Filter"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#202124"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView style="@style/FilterHeaderStyle" android:text="By Date" />
+    <LinearLayout
+        android:id="@+id/sortDateNew"
+        style="@style/FilterRowStyle">
+
+        <ImageView
+            android:src="@drawable/ic_arrow_downward"
+            style="@style/FilterIconStyle" />
+        <TextView
+            android:text="Newest First"
+            style="@style/FilterTextStyle" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sortDateOld"
+        style="@style/FilterRowStyle">
+
+        <ImageView
+            android:src="@drawable/ic_arrow_upward"
+            style="@style/FilterIconStyle" />
+        <TextView
+            android:text="Oldest First"
+            style="@style/FilterTextStyle" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F1F1F1" android:layout_marginVertical="8dp"/>
+
+    <TextView style="@style/FilterHeaderStyle" android:text="By Importance" />
+    <LinearLayout android:id="@+id/sortImpHigh" style="@style/FilterRowStyle">
+        <ImageView android:src="@drawable/ic_priority_high" style="@style/FilterIconStyle" />
+        <TextView android:text="Priority: High to Low" style="@style/FilterTextStyle" />
+    </LinearLayout>
+
+</LinearLayout>
